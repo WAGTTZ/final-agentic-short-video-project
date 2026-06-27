@@ -1,0 +1,41 @@
+{
+  "project_title": "NUTN_CSIE_60s_Promo",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "time_range": "0-5",
+      "visual_plan": "快速切換的科技感畫面：學生開啟筆電、跑動程式碼的螢幕、特寫敲擊鍵盤的手。",
+      "b_roll_recommendation": "自製程式碼畫面綠屏錄影或免費科技素材"
+    },
+    {
+      "scene_id": 2,
+      "time_range": "5-15",
+      "visual_plan": "南大紅樓校園外觀，或資工系館大門，搭配簡潔的系名標題浮現。",
+      "b_roll_recommendation": "實地拍攝校園風景（全景或空拍縮時）"
+    },
+    {
+      "scene_id": 3,
+      "time_range": "15-30",
+      "visual_plan": "教室上課或電腦教室實作畫面。教授在白板講解，學生專注盯著螢幕。",
+      "b_roll_recommendation": "課堂教學實景側拍"
+    },
+    {
+      "scene_id": 4,
+      "time_range": "30-45",
+      "visual_plan": "小組在白板前討論專題。展示學生開發的 App 畫面或硬體實驗電路板。",
+      "b_roll_recommendation": "實驗室討論與成果操作特寫"
+    },
+    {
+      "scene_id": 5,
+      "time_range": "45-55",
+      "visual_plan": "溫馨的實驗室日常，同學們互相討論並露出笑容，展現良好的學習氛圍。",
+      "b_roll_recommendation": "自然的師生互動或同儕合作側錄"
+    },
+    {
+      "scene_id": 6,
+      "time_range": "55-60",
+      "visual_plan": "片尾資訊圖卡浮現，呈現南大資工官方標誌（或替代字體）與宣傳 Slogan。",
+      "b_roll_recommendation": "靜態字卡結合簡潔轉場動畫"
+    }
+  ]
+}

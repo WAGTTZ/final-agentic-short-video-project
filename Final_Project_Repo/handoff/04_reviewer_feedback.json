@@ -1,0 +1,14 @@
+{
+  "review_status": "Passed with conditions",
+  "checklist": {
+    "duration_check_55_to_65s": true,
+    "factual_accuracy_no_false_claims": true,
+    "copyright_compliance_check": true,
+    "portrait_rights_clearance": true
+  },
+  "review_comments": [
+    "影片長度估算約 60 秒，符合 55-65 秒規格限制。",
+    "無提及未經證實之數據（如：虛構招生名額或排名），符合真實性原則。",
+    "提醒：實地拍攝時，請確保入鏡之師生均知情且同意。背景音樂請使用 CC0 或無版權限制音樂。"
+  ]
+}
